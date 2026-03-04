@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Privacy Policy — NanoClaw</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500&display=swap');
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #0e0e0e;
+      --surface: #161616;
+      --border: #2a2a2a;
+      --text: #e8e8e8;
+      --muted: #888;
+      --accent: #c8f04a;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 300;
+      line-height: 1.8;
+      min-height: 100vh;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 2rem 0;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+
+    .logo {
+      font-family: 'DM Serif Display', serif;
+      font-size: 1.4rem;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .logo span {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      background: var(--accent);
+      border-radius: 50%;
+    }
+
+    .hero {
+      padding: 4rem 0 3rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 3rem;
+    }
+
+    .hero h1 {
+      font-family: 'DM Serif Display', serif;
+      font-size: clamp(2rem, 5vw, 3rem);
+      font-weight: 400;
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      margin-bottom: 1rem;
+    }
+
+    .hero .meta {
+      color: var(--muted);
+      font-size: 0.875rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .hero .meta strong {
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    section {
+      margin-bottom: 3rem;
+    }
+
+    h2 {
+      font-family: 'DM Serif Display', serif;
+      font-size: 1.3rem;
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      margin-bottom: 1rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    h2 .num {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.7rem;
+      font-weight: 500;
+      color: var(--accent);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      background: rgba(200, 240, 74, 0.1);
+      padding: 0.2rem 0.5rem;
+      border-radius: 4px;
+    }
+
+    p {
+      color: #ccc;
+      margin-bottom: 1rem;
+      font-size: 0.975rem;
+    }
+
+    ul {
+      list-style: none;
+      margin-bottom: 1rem;
+    }
+
+    ul li {
+      color: #ccc;
+      font-size: 0.975rem;
+      padding: 0.4rem 0 0.4rem 1.5rem;
+      position: relative;
+      border-bottom: 1px solid #1e1e1e;
+    }
+
+    ul li::before {
+      content: '→';
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-size: 0.8rem;
+    }
+
+    .highlight-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      padding: 1.25rem 1.5rem;
+      border-radius: 0 8px 8px 0;
+      margin-bottom: 1rem;
+    }
+
+    .highlight-box p {
+      margin: 0;
+      color: var(--text);
+      font-size: 0.9rem;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(200, 240, 74, 0.3);
+      transition: border-color 0.2s;
+    }
+
+    a:hover { border-color: var(--accent); }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 2rem 0;
+      margin-top: 4rem;
+      color: var(--muted);
+      font-size: 0.825rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: rgba(200, 240, 74, 0.08);
+      border: 1px solid rgba(200, 240, 74, 0.2);
+      color: var(--accent);
+      font-size: 0.75rem;
+      font-weight: 500;
+      padding: 0.3rem 0.8rem;
+      border-radius: 100px;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div class="logo"><span></span> NanoClaw</div>
+  </div>
+</header>
+
+<div class="container">
+  <div class="hero">
+    <p class="meta">Last updated: <strong>March 2026</strong></p>
+    <h1>Privacy Policy</h1>
+    <div class="badge">Personal Use Application</div>
+  </div>
+
+  <section>
+    <h2><span class="num">01</span> Overview</h2>
+    <p>NanoClaw is a personal AI assistant application ("the App") operated by Aidan ("we", "us", or "our"). This Privacy Policy explains how the App collects, uses, and protects information when you connect your WHOOP device data to NanoClaw.</p>
+    <div class="highlight-box">
+      <p>NanoClaw is a personal-use application. Your data is never sold, shared with third parties, or used for advertising purposes.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="num">02</span> Data We Access</h2>
+    <p>When you connect your WHOOP account, we access the following data with your explicit permission:</p>
+    <ul>
+      <li>Recovery scores and heart rate variability</li>
+      <li>Sleep duration, quality, and timing</li>
+      <li>Daily strain and physiological cycles</li>
+      <li>Workout activity type and accumulated strain</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="num">03</span> How We Use Your Data</h2>
+    <p>WHOOP data accessed by NanoClaw is used exclusively for:</p>
+    <ul>
+      <li>Generating personalised health and performance summaries via the Ava assistant</li>
+      <li>Providing morning briefings combining recovery, sleep, and daily readiness scores</li>
+      <li>Delivering training recommendations based on your current recovery status</li>
+      <li>Weekly wellness summaries on request</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="num">04</span> Data Storage & Security</h2>
+    <p>All data processed by NanoClaw is handled as follows:</p>
+    <ul>
+      <li>Data is processed locally on a private Mac device — it is never sent to external servers</li>
+      <li>OAuth tokens are stored in an encrypted local environment file and are never committed to any repository</li>
+      <li>No WHOOP data is stored permanently — it is fetched on demand and processed in memory</li>
+      <li>Access tokens are refreshed automatically and stored securely on the local device only</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="num">05</span> Data Sharing</h2>
+    <div class="highlight-box">
+      <p>We do not sell, trade, rent, or share your WHOOP data with any third parties under any circumstances.</p>
+    </div>
+    <p>Your health data is used solely within the NanoClaw personal assistant environment and is never transmitted beyond the local device running the application.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">06</span> Your Rights</h2>
+    <p>You may revoke NanoClaw's access to your WHOOP data at any time by:</p>
+    <ul>
+      <li>Visiting your WHOOP account settings and removing the NanoClaw application</li>
+      <li>Contacting us directly to request deletion of any locally stored tokens</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="num">07</span> Third Party Services</h2>
+    <p>NanoClaw integrates with the following third-party services, each governed by their own privacy policies:</p>
+    <ul>
+      <li>WHOOP Developer API — <a href="https://www.whoop.com/us/en/privacy-policy/" target="_blank">whoop.com/privacy-policy</a></li>
+      <li>Anthropic Claude API — <a href="https://www.anthropic.com/privacy" target="_blank">anthropic.com/privacy</a></li>
+      <li>Google Cloud Services — <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="num">08</span> Contact</h2>
+    <p>If you have any questions about this Privacy Policy or how your data is handled, please contact us directly via the NanoClaw WhatsApp assistant or by reaching out to the application owner.</p>
+  </section>
+
+</div>
+
+<footer>
+  <div class="container" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem; width:100%">
+    <span>© 2026 NanoClaw. Personal use application.</span>
+    <div class="logo" style="font-size:1rem"><span></span> NanoClaw</div>
+  </div>
+</footer>
+
+</body>
+</html>
